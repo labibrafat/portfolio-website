@@ -116,3 +116,6 @@ main { flex: 1 0 auto; }
 .gallery .card .repo-link { margin-top: auto; padding-top: 16px; align-self: flex-start; }
 .repo-link.muted { color: var(--muted); font-weight: 400; border-bottom: 0; }
 .gallery .tags { margin-bottom: 4px; }
+
+/* No lime box when clicking checkboxes and radio buttons (text fields keep their focus outline) */
+input[type="checkbox"]:focus, input[type="radio"]:focus { outline: none; }
